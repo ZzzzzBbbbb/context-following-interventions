@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.DS_Store
+**/data/*_full.json
+**/results/
+scan_*.json
+interv_*.json
+caa_*.json
+dola_*.json
+iti_*.json
+*.log
+*.png
+*.pdf

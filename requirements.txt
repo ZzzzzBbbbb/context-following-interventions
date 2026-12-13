@@ -1,0 +1,9 @@
+torch==2.3.0
+transformers==4.44.2
+numpy==1.26.4
+scikit-learn==1.7.2
+statsmodels==0.14.6
+datasets==2.21.0
+matplotlib>=3.7
+sentencepiece>=0.1.99
+protobuf>=4.25
