@@ -62,6 +62,33 @@ Not included: `popqa_input_full.json` (4.3 MB, 14267 records), the raw TriviaQA
 parquet, and all per-case scan/intervene JSON (several GB). The full variants can be
 rebuilt with `--full` on the corresponding prep script.
 
+## Release artifacts
+
+The per-case scan / intervene JSON and the derived analysis tables are published as
+release assets:
+
+https://github.com/ZzzzzBbbbb/context-following-interventions/releases/tag/v1.0
+
+| asset | contents | size |
+|---|---|---|
+| cf_artifacts.tar.gz | CounterFact scan_*, interv_*, results/ | 13 MB |
+| mq_artifacts.tar.gz | MQuAKE scan_*, interv_* (3 forms), results/ | 27 MB |
+| tqa_artifacts.tar.gz | TriviaQA scan_*, interv_*, results/ | 15 MB |
+| popqa_artifacts.tar.gz | PopQA scan_*, interv_*, results/ | 25 MB |
+| cfpara_artifacts.tar.gz | cfpara scan_* | 6 MB |
+| external_methods.tar.gz | CAA, DoLA, ITI results | 60 MB |
+| analysis_outputs.tar.gz | main/analysis JSON and reports | 58 MB |
+| SHA256SUMS | checksums for the seven archives | |
+
+Each archive is rooted at the directory it restores into, so unpacking into
+`experiments/code/` puts every file back where the code expects it:
+
+~~~
+tar -xzf mq_artifacts.tar.gz -C experiments/code/
+tar -xzf analysis_outputs.tar.gz -C experiments/code/
+sha256sum -c SHA256SUMS
+~~~
+
 ## Install
 
 ~~~
