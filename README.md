@@ -40,8 +40,10 @@ experiments/code/
 To ensure exact reproducibility of the results reported in the manuscript, the
 pre-processed and stratified sampled datasets (seed=42, n=2000 per dataset) used
 in our experiments are provided directly in this repository, under
-`experiments/code/<dataset>/data/`. You can run the scan and audit scripts directly
-using these provided JSON files. If you wish to re-generate or expand the datasets
+`experiments/code/<dataset>/data/`, so the scan stage runs without any download.
+The analysis layer (`main/analysis/`) reads the per-case scan/intervene JSON that
+the scan and intervene stages produce; those artifacts are archived separately.
+If you wish to re-generate or expand the datasets
 from the original HuggingFace sources, please run `popqa_prep.py` (and the equivalent
 scripts for the other datasets). Note that re-generation may yield slight
 variations due to upstream dataset updates.
